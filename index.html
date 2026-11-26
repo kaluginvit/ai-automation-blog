@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Виталий Калугин — AI-автоматизация, Telegram-боты и n8n</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --ink: #172033;
+      --muted: #52607a;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --border: #dce3ef;
+      --pin-bg: #f0f7ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 16px;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--accent); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 22px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+    }
+    .pinned {
+      background: var(--pin-bg);
+      border: 1.5px solid #93c5fd;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    .badge-soft {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    h1, h2, h3 {
+      line-height: 1.28;
+      margin-top: 0;
+    }
+    h1 { font-size: 1.65rem; margin-bottom: 10px; }
+    h2 { font-size: 1.32rem; margin-bottom: 12px; }
+    h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    ul, ol { padding-left: 20px; }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 16px 0;
+    }
+    .mini-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .mini-card strong {
+      display: block;
+      color: var(--accent);
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+    }
+    .cta-box {
+      background: #172033;
+      color: #f8fafc;
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin-top: 16px;
+    }
+    .cta-box a {
+      display: inline-block;
+      margin-top: 10px;
+      background: #3b82f6;
+      color: #fff;
+      text-decoration: none;
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Виталий Калугин · AI-автоматизация и боты</div>
+      <nav>
+        <a href="#pinned">Закреплённый пост</a>
+        <a href="#case-lead-bot">Кейс</a>
+        <a href="#article">Статья</a>
+        <a href="#lead-magnet">Чек-лист</a>
+      </nav>
+    </header>
+
+    <section id="pinned" class="card pinned">
+      <span class="badge">Закреплённый пост</span>
+      <h1>Настраиваю Telegram-ботов и n8n-пайплайны для малого бизнеса: заявки обрабатываются 24/7 без потери лидов</h1>
+      <p>Привет! Я Виталий — специалист по AI-автоматизации, Telegram-ботам и интеграциям в n8n. Помогаю предпринимателям и небольшим сервисным командам экономить <strong>20–40 часов рутины в месяц</strong> без найма новых сотрудников.</p>
+      <ul>
+        <li><strong>Стартовый микрозаказ:</strong> Telegram-бот приёма и квалификации заявок (5–7 вопросов брифа) с записью в Google Sheets и мгновенным уведомлением в Telegram — 3–5 дней, от 5 000 ₽.</li>
+        <li><strong>Автоматизация процессов в n8n:</strong> связки «форма на сайте / мессенджер → CRM / таблица → уведомления».</li>
+        <li><strong>AI-ассистенты по базе знаний:</strong> ответы клиентам или сотрудникам по вашим FAQ и регламентам с передачей сложных вопросов оператору.</li>
+      </ul>
+      <p><strong>Следующий шаг:</strong> заберите ниже бесплатный чек-лист подготовки к автоматизации или напишите с пометкой <em>«Аудит»</em> — за 15 минут разберём ваш текущий поток заявок.</p>
+    </section>
+
+    <article id="case-lead-bot" class="card">
+      <span class="badge badge-soft">Кейс · Понедельник</span>
+      <h2>Почему заявки из мессенджеров теряются и как мы закрыли это одним Telegram-ботом</h2>
+      <div class="meta">Формат 1 — Пост (история целиком) · Направление: приём и квалификация лидов</div>
+      <p>Когда клиенты пишут вечером или в выходные, а менеджер вручную уточняет одни и те же 5–7 деталей и переносит контакты в таблицу, часть обращений неизбежно остывает. В прикладном проекте на базе Telegram Bot API (FSM-сценарий) я перенёс первичный бриф в пошагового бота.</p>
+      <p>Пользователь проходит 6 коротких вопросов прямо в Telegram, бот проверяет корректность контакта, за секунды сохраняет структурированную заявку в базу/таблицу и сразу отправляет менеджеру готовое резюме. Для нестандартных вопросов предусмотрена кнопка выхода на живого специалиста.</p>
+      <p><strong>Результат:</strong> первичная квалификация работает 24/7 без ручной рутины, заявки не теряются вне рабочего времени, а команда общается с уже подготовленным клиентом.</p>
+
+      <h3>Серия карточек (5 шагов решения)</h3>
+      <div class="cards-grid">
+        <div class="mini-card"><strong>1. Проблема</strong>Заявки в мессенджере теряются вечером и отнимают по 15 минут на однотипную переписку.</div>
+        <div class="mini-card"><strong>2. Что сделали</strong>Перевели первичный бриф в Telegram-бота с 6 вопросами и проверкой контакта.</div>
+        <div class="mini-card"><strong>3. Решение</strong>Подключили автосохранение в таблицу/БД, уведомление менеджеру и кнопку выхода на человека.</div>
+        <div class="mini-card"><strong>4. Результат</strong>Квалификация идёт 24/7, карточка лида формируется за секунды без ручного переноса.</div>
+        <div class="mini-card"><strong>5. Призыв (CTA)</strong>Нужен такой же порядок в заявках? Закажите разбор под стартовый микрозаказ.</div>
+      </div>
+
+      <div class="cta-box">
+        <strong>Хотите убрать рутину в приёме заявок?</strong>
+        <div>Пришлите описание вашего текущего канала обращений — покажу демо-сценарий и оценю запуск за 3–5 рабочих дней.</div>
+        <a href="https://github.com/kaluginvit/Portfolio" target="_blank" rel="noopener">Смотреть портфолио проектов</a>
+      </div>
+    </article>
+
+    <article id="article" class="card">
+      <span class="badge badge-soft">Статья · Архитектура решения</span>
+      <h2>Как устроен надёжный бот для приёма заявок без переусложнения</h2>
+      <p><strong>1. Выбор процесса.</strong> Автоматизировать в первую очередь стоит повторяемый сбор фактов (5–7 вопросов), а не сложные переговоры. Это даёт быстрый измеримый эффект уже на первой неделе.</p>
+      <p><strong>2. Стек и логика.</strong> Конечный автомат (FSM) удерживает шаг диалога и проверяет формат контактов. Для быстрого запуска подходит связка <code>Telegram + n8n + Google Sheets</code>, для высокой нагрузки и сложной логики — Python (<code>aiogram</code>) + БД.</p>
+      <p><strong>3. Ограничения и контроль человека.</strong> Оптимальная длина опроса — 5–7 шагов. Обязательна кнопка передачи сложного запроса менеджеру и тестирование на 3–5 контрольных сценариях перед запуском.</p>
+    </article>
+
+    <section id="lead-magnet" class="card">
+      <span class="badge badge-soft">Лид-магнит · Чек-лист</span>
+      <h2>7 вопросов, на которые нужно ответить до автоматизации входящих заявок</h2>
+      <ol>
+        <li>Из каких каналов сейчас приходят обращения (Telegram, сайт, соцсети)?</li>
+        <li>В какое время суток теряется больше всего заявок?</li>
+        <li>Какие 5 обязательных полей менеджер должен знать до первого звонка?</li>
+        <li>Куда должна попадать готовая карточка лида (Google Sheets, CRM, чат уведомлений)?</li>
+        <li>В каких случаях бот обязан сразу передать диалог живому человеку?</li>
+        <li>По каким 3 тестовым заявкам вы проверите готовность сценария при приёмке?</li>
+        <li>Кто в команде отвечает за обработку готовых заявок после уведомления?</li>
+      </ol>
+    </section>
+
+    <footer>
+      © 2026 Виталий Калугин · Публикация для урока FGd03 · <a href="https://github.com/kaluginvit/ai-automation-blog" target="_blank" rel="noopener">Репозиторий на GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>
